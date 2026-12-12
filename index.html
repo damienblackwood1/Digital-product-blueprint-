@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Product Academy – Build and Sell Digital Products</title>
+<meta name="description" content="Step-by-step course and lifetime membership for beginners who want to create, package and sell digital products. $49 one-time.">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  html{scroll-behavior:smooth}
+  body{background:#0B0F19;color:#F1F5F9;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+  .btn{display:block;width:100%;text-align:center;background:#10B981;color:#04130D;font-weight:800;font-size:1.125rem;padding:1rem 1.25rem;border-radius:.875rem;transition:transform .1s,background .2s;min-height:56px}
+  .btn:active{transform:scale(.98)}.btn:hover{background:#34D399}
+  .card{background:#131A2B;border:1px solid #243049;border-radius:1rem}
+  details>summary{list-style:none;cursor:pointer;min-height:56px}details>summary::-webkit-details-marker{display:none}
+  details[open] .chev{transform:rotate(180deg)}.chev{transition:transform .2s}
+  input[type=range]{width:100%;accent-color:#10B981;height:32px}
+  .inp{width:100%;background:#0B0F19;border:1px solid #2E3B58;border-radius:.75rem;padding:.875rem 1rem;font-size:16px;color:#fff}
+  .inp:focus,.btn:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #F59E0B;outline-offset:2px}
+  #sticky{transform:translateY(120%);transition:transform .3s}#sticky.show{transform:none}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="antialiased pb-28">
+
+<div class="text-center text-sm font-semibold px-4 py-2.5" style="background:#F59E0B;color:#1A1203">⚡ Limited Founder Pricing: Lifetime Membership Access for $49 (Normally $249)</div>
+
+<main class="max-w-xl mx-auto px-5">
+
+<!-- HERO -->
+<section class="pt-10 pb-12">
+  <p class="inline-block text-sm font-semibold rounded-full px-3 py-1 mb-5" style="background:#10B98122;color:#34D399">No inventory. No face on camera.</p>
+  <h1 class="text-4xl font-extrabold leading-tight tracking-tight">Turn what you already know into a digital product that sells while you sleep.</h1>
+  <p class="mt-5 text-lg text-slate-300 leading-relaxed">A 4-step system for beginners: <b class="text-white">pick an idea buyers want, build it in a weekend, price it right, and sell it with short-form content.</b> Every lesson ends with something you ship.</p>
+  <button class="btn mt-7 js-join">Start Building Today — $49</button>
+  <p class="mt-3 text-center text-sm text-slate-400">Instant Digital Access • One-Time Payment • No Monthly Fees</p>
+</section>
+
+<!-- PROBLEM / SOLUTION -->
+<section class="pb-12">
+  <h2 class="text-3xl font-extrabold leading-tight">Stuck watching tutorials but never launching?</h2>
+  <p class="mt-4 text-slate-300 text-lg leading-relaxed">You’ve saved the videos. You’ve bought the notebook. But you still don’t know what to sell, how to make it, or where the first buyer comes from. That’s not a motivation problem. It’s a missing blueprint.</p>
+  <div class="mt-6 grid gap-3">
+    <div class="card p-4"><b>Without a system</b><p class="text-slate-400 mt-1">Endless idea hopping, half-finished files, and posts that get views but no sales.</p></div>
+    <div class="card p-4" style="border-color:#10B981"><b class="text-emerald-400">With the blueprint</b><p class="text-slate-300 mt-1">One validated idea, one finished product, one clear offer, and a daily content routine that points to it.</p></div>
+  </div>
+  <p class="mt-6 text-slate-300">Built for: students, side-hustlers, creators, and anyone who wants an online income stream without shipping boxes.</p>
+</section>
+
+<!-- CURRICULUM -->
+<section class="pb-12">
+  <h2 class="text-3xl font-extrabold">What’s inside: 5 modules</h2>
+  <p class="mt-2 text-slate-400">Tap a module to see the lessons.</p>
+  <div class="mt-5 grid gap-3" id="curr"></div>
+</section>
+
+<!-- VALUE STACK -->
+<section class="pb-12">
+  <h2 class="text-3xl font-extrabold">What’s included in your $49 membership</h2>
+  <ul class="mt-5 grid gap-3">
+    <li class="card p-4"><b>Core video training</b><p class="text-slate-400 mt-1">All 5 modules, watch on your phone, at your pace.</p></li>
+    <li class="card p-4"><b>Plug-and-play templates</b><p class="text-slate-400 mt-1">Product layouts, sales page copy, and post scripts you can edit and reuse.</p></li>
+    <li class="card p-4"><b>Launch checklist</b><p class="text-slate-400 mt-1">A step-by-step list from idea to first listing live.</p></li>
+    <li class="card p-4"><b>Private member community and support</b><p class="text-slate-400 mt-1">Ask questions, get feedback, and see what others are building.</p></li>
+    <li class="card p-4"><b>Lifetime access and future updates</b><p class="text-slate-400 mt-1">Pay once. No monthly fees.</p></li>
+  </ul>
+  <button class="btn mt-6 js-join">Join Now — $49</button>
+</section>
+
+<!-- CALCULATOR -->
+<section class="pb-12">
+  <h2 class="text-3xl font-extrabold">See the math</h2>
+  <p class="mt-2 text-slate-400">Move the sliders to see what a digital product could earn at different prices and sales volumes.</p>
+  <div class="card p-5 mt-5">
+    <div class="flex justify-between items-baseline"><label for="price" class="font-semibold">Product price</label><span id="priceV" class="text-2xl font-extrabold text-emerald-400">$29</span></div>
+    <input id="price" type="range" min="15" max="99" value="29">
+    <div class="flex justify-between items-baseline mt-4"><label for="sales" class="font-semibold">Sales per day</label><span id="salesV" class="text-2xl font-extrabold text-emerald-400">3</span></div>
+    <input id="sales" type="range" min="1" max="20" value="3">
+    <div class="mt-5 rounded-xl p-4 text-center" style="background:#0B0F19">
+      <p class="text-slate-400 text-sm">Potential monthly revenue</p>
+      <p id="rev" class="text-5xl font-extrabold text-emerald-400 mt-1">$2,610</p>
+      <p id="payback" class="text-slate-300 mt-3"></p>
+    </div>
+    <p class="text-xs text-slate-500 mt-4">Illustrative math only (price × sales × 30 days), before payment fees, taxes or ad costs. It is not a prediction or guarantee. Results depend on your product, audience and effort, and many people earn nothing.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="pb-12">
+  <h2 class="text-3xl font-extrabold">Questions, answered</h2>
+  <div class="mt-5 grid gap-3" id="faq"></div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="pb-14">
+  <div class="card p-6 text-center" style="border-color:#10B981">
+    <h2 class="text-3xl font-extrabold leading-tight">Your first digital product starts today.</h2>
+    <p class="mt-3 text-slate-300">One payment of $49. Lifetime membership. Instant access once your payment is confirmed.</p>
+    <button class="btn mt-6 js-join">Join Now — $49</button>
+    <p class="mt-3 text-sm text-slate-400">Founder pricing won’t last. Price rises to $249 after launch.</p>
+  </div>
+</section>
+</main>
+
+<footer class="max-w-xl mx-auto px-5 pb-10 text-xs text-slate-500 leading-relaxed">
+  <p>© <span id="yr"></span> Digital Product Academy. All rights reserved.</p>
+  <p class="mt-2">Earnings disclaimer: We make no promise of income. Any figures shown are examples for illustration. Your results depend on your effort, skills and market conditions. This is an educational product.</p>
+  <p class="mt-2">Not affiliated with or endorsed by TikTok.</p>
+</footer>
+
+<!-- STICKY CTA -->
+<div id="sticky" class="fixed bottom-0 inset-x-0 z-30 p-3" style="background:#0B0F19ee;border-top:1px solid #243049;padding-bottom:max(.75rem,env(safe-area-inset-bottom))">
+  <div class="max-w-xl mx-auto"><button class="btn js-join" style="min-height:52px">Get Instant Access — $49</button></div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div id="modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <div id="backdrop" class="absolute inset-0 bg-black/70"></div>
+  <div class="absolute inset-x-0 bottom-0 sm:inset-0 sm:m-auto sm:max-w-lg sm:h-fit max-h-[94vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl p-5" style="background:#0F1524;border:1px solid #243049">
+    <div class="flex justify-between items-center mb-4">
+      <h2 id="mtitle" class="text-xl font-extrabold">Secure Checkout · $49</h2>
+      <button id="close" class="text-3xl leading-none px-3 py-1 text-slate-400" aria-label="Close">×</button>
+    </div>
+    <div class="grid grid-cols-2 gap-2 mb-5" role="tablist">
+      <button id="t1" role="tab" class="tab rounded-xl py-3 text-sm font-bold">Crypto / USDC <span class="block text-xs font-medium opacity-80">Recommended</span></button>
+      <button id="t2" role="tab" class="tab rounded-xl py-3 text-sm font-bold">Card / Apple Pay <span class="block text-xs font-medium opacity-80">Partner checkout</span></button>
+    </div>
+
+    <!-- TAB 1 -->
+    <div id="p1">
+      <div id="step1">
+        <p class="font-bold mb-2">Pay $49 in about 60 seconds</p>
+        <ol class="text-slate-300 text-sm grid gap-2 mb-4 list-decimal pl-5">
+          <li>Open your crypto app (<b>Coinbase, Kraken, Binance, Trust Wallet or Phantom</b>) and choose <b>Withdraw / Send</b>.</li>
+          <li>Pick <b>USDC</b> (a digital dollar worth $1 each) and select the network <b>Polygon</b> (not Ethereum).</li>
+          <li>Paste the address below and send <b>exactly $49.00 USDC</b>.</li>
+          <li>Copy your <b>Transaction ID (hash)</b> or take a screenshot, then fill in the form.</li>
+        </ol>
+        <div class="card p-3 mb-4">
+          <span class="inline-block text-xs font-bold rounded-full px-2.5 py-1 mb-2" id="netBadge" style="background:#F59E0B;color:#1A1203"></span>
+          <p class="text-xs text-slate-400">Wallet address</p>
+          <p id="addr" class="font-mono text-sm break-all mt-1"></p>
+          <button id="copy" class="btn mt-3" style="min-height:48px;font-size:1rem">Copy Address</button>
+          <p class="text-xs text-amber-400 mt-2">Only send USDC on the network shown. Funds sent on another network can be lost.</p>
+        </div>
+        <div class="grid gap-3">
+          <div><label for="fn" class="text-sm font-semibold">Full name</label><input id="fn" class="inp mt-1" autocomplete="name" placeholder="Jane Smith"></div>
+          <div><label for="em" class="text-sm font-semibold">Email (where access is sent)</label><input id="em" type="email" class="inp mt-1" autocomplete="email" placeholder="you@email.com"></div>
+          <div><label for="tx" class="text-sm font-semibold">Transaction hash or confirmation ID</label><input id="tx" class="inp mt-1" placeholder="Paste hash, or type “screenshot” and send it next"></div>
+          <p id="err" class="text-sm text-red-400 hidden"></p>
+          <button id="confirm" class="btn">Confirm My $49 Payment</button>
+        </div>
+      </div>
+      <div id="step2" class="hidden text-center py-4">
+        <div class="mx-auto w-16 h-16 rounded-full flex items-center justify-center text-3xl" style="background:#10B98122;color:#10B981">✓</div>
+        <h3 class="text-2xl font-extrabold mt-4">Payment details received</h3>
+        <p class="text-slate-300 mt-2">One last step: tap below to send your details so your membership can be unlocked. Your message is already written for you.</p>
+        <a id="send" href="#" target="_blank" rel="noopener" class="btn mt-5">Open TikTok to Send Confirmation</a>
+        <p id="sendNote" class="text-sm text-slate-400 mt-3"></p>
+        <p class="text-xs text-slate-500 mt-4">Access is sent to <span id="emShow" class="text-slate-300"></span> once your payment is verified.</p>
+      </div>
+    </div>
+
+    <!-- TAB 2 -->
+    <div id="p2" class="hidden">
+      <p class="font-bold">Prefer to pay by card?</p>
+      <p class="text-slate-300 text-sm mt-2">Pay with a debit or credit card, Apple Pay or Cash App on our secure partner checkout. Access is delivered to your email right after payment.</p>
+      <ul class="text-sm text-slate-300 mt-4 grid gap-1"><li>✓ One-time $49, no subscription</li><li>✓ Instant delivery after payment</li><li>✓ Card details handled by the payment partner, never by this page</li></ul>
+      <a id="cardBtn" href="#" target="_blank" rel="noopener" class="btn mt-5">Continue to Secure Checkout — $49</a>
+      <p id="cardNote" class="text-sm text-amber-400 mt-3 hidden"></p>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============ EDIT THESE ============ */
+const CONFIG = {
+  WALLET: "0x87127A364D3b3C30c52139d39e2A0B99702fBcea",
+  NETWORK: "Polygon",
+  CONTACT_URL: "https://www.tiktok.com/@damienblackwood_1",   // e.g. https://www.tiktok.com/@yourname
+  CARD_URL: "[PASTE_YOUR_PARTNER_STRIPE_OR_GUMROAD_LINK_HERE]"
+};
+/* ==================================== */
+
+const $ = s => document.querySelector(s);
+const isSet = v => v && !/^\[PASTE/.test(v);
+
+// Curriculum + FAQ
+const MODULES = [
+  ["Finding High-Demand Digital Product Ideas That Actually Sell", ["Spot problems people already pay to solve", "Turn your skills and interests into product angles", "Validate an idea in 24 hours before you build", "Pick your first product with a simple scoring sheet"]],
+  ["Creating & Packaging Your Product Fast (Using Free & AI Tools)", ["Choose a format: e-book, template, guide or mini-course", "Build it with free design and AI tools", "Package it so it looks premium", "Quality-check and add a bonus"]],
+  ["High-Converting Pricing & Offer Positioning", ["Price anchoring and the $15–$99 sweet spot", "Write a headline and offer buyers understand", "Bundles, upsells and bonuses", "Guarantees and trust elements"]],
+  ["Turning Short-Form TikTok Content Into Daily Buyers", ["Faceless content formats that work", "Hooks, scripts and calls to action", "Optimizing your bio link", "A 14-day posting plan"]],
+  ["Automating Delivery & Scaling Your Digital Store", ["Set up your store and instant delivery", "Email follow-up for repeat sales", "Track what sells and double down", "Add your next product"]]
+];
+const FAQS = [
+  ["Do I need any experience?", "No. The course starts from zero and every lesson is step by step. If you can use a phone or laptop, you can follow along."],
+  ["How much time does it take?", "Most members finish the training in a few weeks at 30–60 minutes a day. You can build your first product in a weekend."],
+  ["What tools do I need?", "A phone or computer and an internet connection. We use free and low-cost tools such as Canva and free AI assistants."],
+  ["How is access delivered?", "After your payment is confirmed, you receive an email with your member login. Card payments are delivered right away. Crypto payments are unlocked once verified, usually within a few hours."],
+  ["Do I have to show my face?", "No. Everything taught works with faceless content: screen recordings, text-on-video and voiceovers."]
+];
+$("#curr").innerHTML = MODULES.map((m, i) => `
+  <details class="card"><summary class="flex items-center justify-between gap-3 p-4">
+    <span><span class="text-emerald-400 text-sm font-bold">Module ${i+1}</span><br><span class="font-bold leading-snug">${m[0]}</span></span>
+    <span class="chev text-slate-400">▾</span></summary>
+    <ul class="px-4 pb-4 grid gap-2 text-slate-300">${m[1].map(l => `<li class="flex gap-2"><span class="text-emerald-400">•</span>${l}</li>`).join("")}</ul></details>`).join("");
+$("#faq").innerHTML = FAQS.map(f => `
+  <details class="card"><summary class="flex items-center justify-between gap-3 p-4"><span class="font-bold">${f[0]}</span><span class="chev text-slate-400">▾</span></summary>
+  <p class="px-4 pb-4 text-slate-300 leading-relaxed">${f[1]}</p></details>`).join("");
+$("#yr").textContent = new Date().getFullYear();
+
+// Calculator
+function calc() {
+  const p = +$("#price").value, s = +$("#sales").value;
+  $("#priceV").textContent = "$" + p; $("#salesV").textContent = s;
+  $("#rev").textContent = "$" + (p * s * 30).toLocaleString("en-US");
+  const n = Math.ceil(49 / p);
+  $("#payback").textContent = `At $${p}, just ${n} sale${n > 1 ? "s" : ""} cover your $49 membership.`;
+}
+$("#price").addEventListener("input", calc); $("#sales").addEventListener("input", calc); calc();
+
+// Sticky bar
+const sticky = $("#sticky");
+const onScroll = () => sticky.classList.toggle("show", window.scrollY > 450);
+window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+// Modal
+const modal = $("#modal");
+function tab(n) {
+  $("#p1").classList.toggle("hidden", n !== 1); $("#p2").classList.toggle("hidden", n !== 2);
+  [1, 2].forEach(i => {
+    const b = $("#t" + i), on = i === n;
+    b.style.background = on ? "#10B981" : "#1A2338"; b.style.color = on ? "#04130D" : "#CBD5E1";
+    b.setAttribute("aria-selected", on);
+  });
+}
+function openModal() { modal.classList.remove("hidden"); document.body.style.overflow = "hidden"; tab(1); $("#step1").classList.remove("hidden"); $("#step2").classList.add("hidden"); }
+function closeModal() { modal.classList.add("hidden"); document.body.style.overflow = ""; }
+document.querySelectorAll(".js-join").forEach(b => b.addEventListener("click", openModal));
+$("#close").addEventListener("click", closeModal); $("#backdrop").addEventListener("click", closeModal);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+$("#t1").addEventListener("click", () => tab(1)); $("#t2").addEventListener("click", () => tab(2));
+
+// Crypto tab
+$("#addr").textContent = CONFIG.WALLET;
+$("#netBadge").textContent = `Network: ${CONFIG.NETWORK} — Send exactly $49.00 USDC`;
+async function copyText(t) {
+  try { await navigator.clipboard.writeText(t); return true; }
+  catch (e) {
+    const ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select(); let ok = false;
+    try { ok = document.execCommand("copy"); } catch (_) {}
+    ta.remove(); return ok;
+  }
+}
+$("#copy").addEventListener("click", async () => {
+  const ok = await copyText(CONFIG.WALLET), b = $("#copy");
+  b.textContent = ok ? "Copied ✓" : "Press and hold the address to copy";
+  setTimeout(() => b.textContent = "Copy Address", 2000);
+});
+$("#confirm").addEventListener("click", async () => {
+  const name = $("#fn").value.trim(), email = $("#em").value.trim(), tx = $("#tx").value.trim(), err = $("#err");
+  const show = m => { err.textContent = m; err.classList.remove("hidden"); };
+  if (name.length < 2) return show("Please enter your full name.");
+  if (!/^\S+@\S+\.\S+$/.test(email)) return show("Please enter a valid email address.");
+  if (tx.length < 3) return show("Please paste your transaction hash or confirmation ID.");
+  err.classList.add("hidden");
+  const msg = `Hi! I just paid $49.00 USDC (${CONFIG.NETWORK}) for the membership.\nName: ${name}\nEmail: ${email}\nTransaction/Confirmation: ${tx}\nPlease unlock my access. Thank you!`;
+  const base = CONFIG.CONTACT_URL, a = $("#send"), note = $("#sendNote");
+  $("#emShow").textContent = email;
+  if (!isSet(base)) { a.href = "#"; note.textContent = "Contact link not set yet. Your message was copied; paste it to the seller."; await copyText(msg); }
+  else if (/wa\.me|whatsapp|t\.me|telegram/i.test(base)) { a.href = base + (base.includes("?") ? "&" : "?") + "text=" + encodeURIComponent(msg); note.textContent = ""; }
+  else { a.href = base; const ok = await copyText(msg); note.textContent = ok ? "Your message was copied. Open TikTok, tap Message on the profile, and paste it." : "Open TikTok, tap Message, and send your name, email and payment ID."; }
+  $("#step1").classList.add("hidden"); $("#step2").classList.remove("hidden");
+});
+
+// Card tab
+const cb = $("#cardBtn");
+if (isSet(CONFIG.CARD_URL)) cb.href = CONFIG.CARD_URL;
+else cb.addEventListener("click", e => { e.preventDefault(); const n = $("#cardNote"); n.textContent = "Card checkout isn’t available yet. Please use the Crypto / USDC tab."; n.classList.remove("hidden"); });
+</script>
+</body>
+</html>
